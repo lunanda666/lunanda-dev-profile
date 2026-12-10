@@ -1,16 +1,40 @@
-# React + Vite
+# Primeiro Projeto React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Primeira aplicação desenvolvida com React e Vite, com o objetivo de praticar os fundamentos de JSX e componentização.
 
-Currently, two official plugins are available:
+## Objetivo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Desenvolver uma aplicação simples utilizando componentes funcionais, compreendendo como organizar a interface em partes menores e reutilizáveis.
 
-## React Compiler
+## Componentes desenvolvidos
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Header
+Componente responsável pelo cabeçalho da aplicação, apresentando o nome e a identificação do desenvolvedor.
 
-## Expanding the ESLint configuration
+### Footer
+Componente responsável pelo rodapé, exibindo a autoria do projeto.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Card
+Componente reutilizável que recebe informações por meio de props, como título e descrição.
+
+### Lista
+Componente que recebe um array de itens por props e utiliza o método `.map()` para renderizar uma lista dinâmica.
+
+### App
+Componente principal responsável por importar, organizar e reunir os demais componentes da aplicação.
+
+## Tecnologias utilizadas
+
+- React
+- JavaScript
+- JSX
+- Vite
+- CSS
+
+## Conceitos praticados
+
+- **JSX:** sintaxe que permite escrever estruturas semelhantes ao HTML dentro do JavaScript.
+- **Componentização:** divisão da interface em componentes menores e independentes.
+- **Props:** propriedades utilizadas para transmitir informações entre componentes.
+- **Reutilização:** utilização de um mesmo componente em diferentes partes da aplicação.
+- **Renderização de listas:** utilização do método
