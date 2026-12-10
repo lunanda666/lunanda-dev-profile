@@ -1,39 +1,60 @@
 
-# Lunanda | Dev Profile
+# Lunanda UI
 
-Estudante de Engenharia da Computação
+Biblioteca de componentes reutilizáveis desenvolvida com React e Tailwind CSS.
 
-## Sobre mim
+## Sobre o projeto
 
-Sou estudante de Engenharia da Computação e estou aprendendo desenvolvimento de software.
+Este projeto foi desenvolvido como atividade acadêmica de Desenvolvimento de Interfaces Dinâmicas e Reativas. O objetivo é praticar a criação de componentes reutilizáveis, estilização com Tailwind CSS e passagem de propriedades (props).
 
-## Meu objetivo
+## Componentes desenvolvidos
 
-Desenvolver soluções criativas utilizando tecnologia e programação.
+### Button
+Botões com diferentes variantes visuais:
+- Primary
+- Danger
+- Secondary
 
-## Tecnologias que estou estudando
+### Badge
+Indicadores visuais de status:
+- Success
+- Warning
+- Danger
+- Info
 
-- Python
-- Java
-- JavaScript
+### Input
+Campos de entrada de dados com suporte a diferentes tipos, como texto, e-mail e senha.
+
+### Card
+Componente de apresentação com título e descrição, estilizado com Tailwind CSS.
+
+### Alert
+Mensagens de feedback com três variantes:
+- Success
+- Error
+- Warning
+
+## Tecnologias utilizadas
+
 - React
+- JavaScript
+- Tailwind CSS
+- Vite
 - HTML e CSS
 
-## Sobre o desenvolvimento
+## Reflexão: Tailwind CSS ou CSS tradicional?
 
-### Programação imperativa
+O Tailwind CSS facilita a estilização dos componentes porque permite utilizar classes diretamente no JSX, sem precisar criar arquivos CSS separados para cada elemento.
 
-Na programação imperativa, descrevemos passo a passo como o computador deve executar uma tarefa. O programador controla diretamente as instruções e as alterações necessárias.
+Entre suas vantagens estão a agilidade no desenvolvimento, a padronização visual e a facilidade de reutilizar estilos através de componentes e props.
 
-### Programação declarativa
+Por outro lado, a quantidade de classes no JSX pode deixar o código extenso e um pouco difícil de ler. Além disso, é necessário conhecer as classes disponíveis no Tailwind, e projetos muito grandes podem exigir organização adicional para evitar repetição de estilos.
 
-Na programação declarativa, descrevemos o resultado que queremos alcançar, sem precisar especificar cada etapa de execução. O React utiliza essa abordagem por meio de componentes e JSX.
+Já o CSS tradicional oferece maior liberdade para organizar e separar as regras de estilo, mas pode exigir mais tempo e manutenção quando existem muitos componentes e variações.
 
-### Virtual DOM
+Concluo que o Tailwind CSS é uma ótima alternativa para desenvolver interfaces rápidas e consistentes, principalmente quando combinado com a componentização do React.
 
-O Virtual DOM é uma representação do DOM real mantida em memória. O React utiliza essa representação para identificar mudanças na interface e atualizar o DOM real de maneira eficiente.
-
-## Desenvolvido por
+## Autor
 
 Lunanda © 2026
 
