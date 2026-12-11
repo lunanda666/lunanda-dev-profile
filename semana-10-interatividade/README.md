@@ -1,16 +1,74 @@
-# React + Vite
+# Lunanda Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação interativa de compras desenvolvida com React e Tailwind CSS para praticar gerenciamento de estados, eventos e validação de formulários.
 
-Currently, two official plugins are available:
+## Objetivo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Compreender o funcionamento do hook `useState`, a atualização de estados, a imutabilidade dos dados e a interação entre componentes.
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Contador
+- Incrementar e decrementar valores.
+- Reiniciar o contador.
+- Gerenciar o valor utilizando `useState`.
 
-## Expanding the ESLint configuration
+### 2. Carrinho de compras
+- Listagem de produtos.
+- Adição e remoção de produtos.
+- Atualização automática do valor total.
+- Feedback visual ao adicionar produtos.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 3. Checkout
+- Formulário com nome e e-mail.
+- Validação de campos obrigatórios.
+- Mensagens de erro.
+- Feedback visual de sucesso.
+
+## Componentes
+
+- `Counter`: contador interativo.
+- `ProductCard`: apresentação dos produtos.
+- `Cart`: gerenciamento dos itens e cálculo do total.
+- `Checkout`: formulário de finalização da compra.
+- `App`: integração dos componentes e gerenciamento do carrinho.
+
+## Tecnologias utilizadas
+
+- React
+- JavaScript
+- JSX
+- Tailwind CSS
+- Vite
+
+## Conceitos praticados
+
+- `useState`
+- Eventos `onClick`, `onChange` e `onSubmit`
+- Props
+- Spread operator
+- Imutabilidade do estado
+- Métodos `map`, `filter` e `reduce`
+- Validação de formulários
+
+## Reflexão: por que não devemos mutar o estado diretamente?
+
+Não devemos modificar o estado diretamente porque o React depende de atualizações de estado para identificar quando precisa renderizar novamente um componente.
+
+Ao utilizar métodos como `push()` diretamente no estado, modificamos o array original, mantendo a mesma referência de memória. Isso pode impedir que o React identifique corretamente a alteração.
+
+O spread operator permite criar uma nova cópia do array, preservando os elementos anteriores e adicionando novos valores.
+
+Por exemplo:
+
+```javascript
+setCarrinho([...carrinho, produto]);
+```
+
+Dessa maneira, o React recebe uma nova referência do array e consegue identificar a atualização do estado, realizando a renderização necessária.
+
+## Autor
+
+Lunanda © 2026
+
+*Construindo conhecimento, um código por vez.*
